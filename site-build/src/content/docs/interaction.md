@@ -45,7 +45,7 @@ evidence: decision
 tech: both
 gate: lint
 scope: The end of a task that took effort or several visits.
-statement: Completion may be celebrated generously: light, sparks, a small jump. It happens once, swells and fades without flicker, and belongs to what the person has done.
+statement: Completion may be celebrated generously: light, sparks, a small jump. It happens once, swells and fades without flicker, and belongs to what the person has done. An empty part of the picture says "not done", so show the picture only when it is known what has been done.
 why: Delight is not only for children. A result that merely appears is easily missed by people who see or react slowly, and joy is a reason to come back.
 wrong: Fireworks after every step. Or a childish cheer that talks down to an adult.
 do: The last piece of a shield is set. A light runs round it, it locks with a small jump, gold sparks fly, and it comes to rest.

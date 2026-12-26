@@ -51,12 +51,12 @@ evidence: decision
 tech: both
 gate: test
 scope: Movement guidance.
-statement: Demonstrate slowly, pause, return, and repeat. Once the person starts to move, the picture follows their movement. It ends when they finish, leave or skip, never because time ran out.
+statement: Demonstrate slowly, pause, return, and repeat. Once the person starts to move, the picture follows their movement. It ends when they finish, leave or skip. If they never start, it repeats several times and then moves on quietly: nothing is recorded, and nobody is told that they failed.
 why: People hear, see and move at different speeds. A demonstration shown once is missed by those who need it most.
 wrong: The arrow plays once in half a second, then the step times out.
 do: The face turns, waits, and turns back, again and again, until the person turns too.
 impl: The reduced-motion version steps between still pictures: facing front, half turned, fully turned. Nothing repeats after the step has ended.
-verify: Stand still for a minute: the demonstration is still running and nothing has been lost.
+verify: Stand still: the whole movement is shown at least twice after the cue, and the step ends without a failure.
 gaps: Two seconds or more for one movement is a candidate from one project, not a finding.
 ```
 
@@ -73,7 +73,7 @@ statement: A simple, friendly line-drawn face may appear while it demonstrates a
 why: The person already sees themself. A drawn person competes with the reflection unless it shows something the reflection cannot: the movement before it is made.
 wrong: A cartoon host stays on the glass. Or the mirror decides from the camera that a visitor is a woman.
 do: The face appears, turns, follows the person, and leaves when the step ends.
-impl: Allow the drawing in demonstration steps only, by name, and reject it everywhere else.
+impl: Allow the drawing in demonstration steps only, by name, and reject it everywhere else. When nothing is known about the person, let the faces take turns.
 verify: Ask first-time viewers what the picture is and what it wants. Both answers must be right.
 gaps: Lining the drawing up with the reflected face needs tracking and suffers from parallax: see POS-01. Which face people prefer has not been tested.
 ```
@@ -87,7 +87,7 @@ evidence: decision
 tech: both
 gate: test
 scope: Guided movements that must reach a certain range, such as recording a face from several sides.
-statement: Progress follows the person's real movement. Half a turn fills half. If they stop short, what is missing stays visibly empty and the rest of the movement is shown again. Directions already done stay lit.
+statement: Progress follows the person's real movement. Half a turn fills half. If they stop short, what is missing stays visibly empty and the rest of the movement is shown again. Directions already done stay lit. A side counts only when it was reached and held.
 why: Phones made this familiar: marks around the face light up where the head has turned. It answers two questions without words: did it see me, and how much is left.
 wrong: The arrow plays its own animation and looks full although the person hardly moved. Or the step ends in silence and nobody knows whether it worked.
 do: The head turns halfway: half the arrow and half the marks on that side are lit. The drawn face shows the remaining half. The head turns further, and the side is complete.

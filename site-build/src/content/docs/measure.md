@@ -118,6 +118,24 @@ verify: With no age given, check that the heavy figures appear.
 gaps: Exact height and line width depend on viewing distance and glass. Record both; no size is fixed here.
 ```
 
+```rule en
+id: MEA-06
+title: Keep the light of a measuring picture away from the signal
+version: v0.2.0
+normative: must
+evidence: decision
+tech: both
+gate: test
+scope: Mirrors that read the pulse, or anything else, from light on the face with a camera.
+statement: A picture that repeats during a camera measurement moves in one slow, even sway. Three times its rate stays below the slowest value the measurement accepts, and its overall brightness stays the same.
+why: The glass lights the face that the camera reads. Light that comes and goes at a heart-like rate can be counted as a heartbeat.
+wrong: A heart that beats every second and sends out fading rings while the camera looks for a pulse.
+do: A heart that swells and settles over five seconds, with no flash and no ring.
+impl: Write the period next to the accepted range and test one against the other.
+verify: Measure the same still person with the picture on and off, in random order, and compare both with a reference device.
+gaps: The effect has not been measured on real glass.
+```
+
 ## Verification and evidence
 
 These rules are design decisions from one half-mirror project, checked on simulated reflections: an average person, a shorter person, and a white shirt. No users have been observed yet. The rules move up in evidence only after tests on real glass.

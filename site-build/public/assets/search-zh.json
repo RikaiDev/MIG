@@ -152,6 +152,12 @@
 		"href": "/zh/measure.html#rule-mea-05"
 	},
 	{
+		"keys": ["相機量心跳", "臉上的光", "動畫速度"],
+		"title": "MEA-06 — 量測圖的光要避開訊號",
+		"why": "必須",
+		"href": "/zh/measure.html#rule-mea-06"
+	},
+	{
 		"keys": ["箭頭", "轉頭", "引導"],
 		"title": "MOV-01 — 要人做動作，就把那個動作演出來",
 		"why": "建議",

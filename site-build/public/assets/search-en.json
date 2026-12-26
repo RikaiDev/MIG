@@ -192,6 +192,12 @@
 		"href": "/measure.html#rule-mea-05"
 	},
 	{
+		"keys": ["camera pulse", "light on the face", "animation speed"],
+		"title": "MEA-06 — Keep the light of a measuring picture away from the signal",
+		"why": "must",
+		"href": "/measure.html#rule-mea-06"
+	},
+	{
 		"keys": ["arrow", "turn head", "guidance"],
 		"title": "MOV-01 — Ask for a movement by showing that movement",
 		"why": "should",

@@ -188,6 +188,12 @@
 		"href": "/zh/movement.html#rule-mov-04"
 	},
 	{
+		"keys": ["數拍子", "停住", "體操", "節奏"],
+		"title": "MOV-05 — 停住的時候數拍子，而且等人到位才開始數",
+		"why": "可選",
+		"href": "/zh/movement.html#rule-mov-05"
+	},
+	{
 		"keys": ["慶祝", "獎勵", "完成動畫"],
 		"title": "FLOW-02 — 真的完成時，好好慶祝一次",
 		"why": "可選",

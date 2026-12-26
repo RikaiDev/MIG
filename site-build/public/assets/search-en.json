@@ -228,6 +228,12 @@
 		"href": "/movement.html#rule-mov-04"
 	},
 	{
+		"keys": ["count", "hold still", "exercise", "rhythm"],
+		"title": "MOV-05 — Count while a position is held, and start the count when the person is there",
+		"why": "may",
+		"href": "/movement.html#rule-mov-05"
+	},
+	{
 		"keys": ["celebrate", "reward", "success animation"],
 		"title": "FLOW-02 — Celebrate once, when something is really complete",
 		"why": "may",

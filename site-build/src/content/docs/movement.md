@@ -95,6 +95,24 @@ impl: Drive the fill from the measured angle, never from a clock. Measure agains
 verify: Ask people to stop halfway on purpose. Can they say what is still missing?
 gaps: Whether people with a stiff neck feel they have failed when a side stays empty is untested. Offer a way to finish without it.
 ```
+
+```rule en
+id: MOV-05
+title: Count while a position is held, and start the count when the person is there
+version: v0.2.0
+normative: may
+evidence: decision
+tech: both
+gate: test
+scope: Movements that must be held for a moment, such as recording a face from several sides.
+statement: Lead it like an exercise that people already know: a short call, then a steady count while they hold. The count begins only once the person has made the movement. Show the same count without sound.
+why: A count tells people how long to hold and when they may let go. A familiar exercise also feels less like being photographed or tested.
+wrong: "Hold still" with no end in sight. Or a beat that runs on while a slow person is still turning.
+do: The head has turned. A voice counts one, two, three, four, and with each beat one of four lights fills. Then comes the call to turn back.
+impl: Count also for someone who moved but did not get all the way, and record only what was really held. Count for nobody who stood still. Stop at once when the person leaves.
+verify: Sound off: do people hold until the fourth light? Do they say that it felt like exercise?
+gaps: One beat a second and four beats are candidates from one project. Which counts feel familiar differs between countries.
+```
 ## Verification and evidence
 
 Test with the sound off and nothing explained. Record how many people make the right movement, and how long they take. The study behind MOV-01 is listed in [Research](research.html).

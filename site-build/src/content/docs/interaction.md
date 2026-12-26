@@ -34,6 +34,26 @@ verify: Walk through all four transitions with real users; log every state the d
 gaps: Timing thresholds (how long is a glance vs a stare) are context-dependent; record per deployment, don't freeze globally.
 ```
 
+## Completion deserves a moment
+
+```rule en
+id: FLOW-02
+title: Celebrate once, when something is really complete
+version: v0.2.0
+normative: may
+evidence: decision
+tech: both
+gate: lint
+scope: The end of a task that took effort or several visits.
+statement: Completion may be celebrated generously: light, sparks, a small jump. It happens once, swells and fades without flicker, and belongs to what the person has done.
+why: Delight is not only for children. A result that merely appears is easily missed by people who see or react slowly, and joy is a reason to come back.
+wrong: Fireworks after every step. Or a childish cheer that talks down to an adult.
+do: The last piece of a shield is set. A light runs round it, it locks with a small jump, gold sparks fly, and it comes to rest.
+impl: Never more than three flashes in one second (WCAG 2.3.1), no sudden full-screen white. The reduced-motion version shows the finished object brighten once.
+verify: Do people smile, and can they say what was completed? Watch for anyone who starts back.
+gaps: How strong a celebration may be before it startles older people has not been measured.
+```
+
 ## Consent before capture
 
 ```rule en

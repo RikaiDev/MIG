@@ -214,5 +214,17 @@
 		"title": "VAL-01 — Sign off on site, never on mockups alone",
 		"why": "should",
 		"href": "/validation.html#rule-val-01"
+	},
+	{
+		"keys": ["progress", "not far enough", "face enrolment", "ring"],
+		"title": "MOV-04 — Fill only as far as the person has moved",
+		"why": "should",
+		"href": "/movement.html#rule-mov-04"
+	},
+	{
+		"keys": ["celebrate", "reward", "success animation"],
+		"title": "FLOW-02 — Celebrate once, when something is really complete",
+		"why": "may",
+		"href": "/interaction.html#rule-flow-02"
 	}
 ]

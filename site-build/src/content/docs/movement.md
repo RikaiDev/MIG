@@ -14,9 +14,9 @@ Use when: the person has to turn, raise or shift part of the body. Do not use wh
 
 ## Demonstration
 
-<img src="assets/ask-for-movement.webp" alt="A friendly line-drawn face seen from the front, half turned, and turned to the side, above an arrow that fills in the same direction." width="1500" height="700" loading="lazy" />
+<img src="assets/ask-for-movement.webp" alt="A line-drawn face inside a ring of marks: the movement shown, the person turned halfway with arrow and marks half filled, and the side complete." width="1500" height="700" loading="lazy" />
 
-The face turns slowly, waits, and turns back. When the person turns, face and arrow follow them.
+The face turns slowly, waits, and turns back. When the person turns, face, arrow and the marks around the face follow them. Turned halfway, they are half full.
 
 ## Specification
 
@@ -78,6 +78,23 @@ verify: Ask first-time viewers what the picture is and what it wants. Both answe
 gaps: Lining the drawing up with the reflected face needs tracking and suffers from parallax: see POS-01. Which face people prefer has not been tested.
 ```
 
+```rule en
+id: MOV-04
+title: Fill only as far as the person has moved
+version: v0.2.0
+normative: should
+evidence: decision
+tech: both
+gate: test
+scope: Guided movements that must reach a certain range, such as recording a face from several sides.
+statement: Progress follows the person's real movement. Half a turn fills half. If they stop short, what is missing stays visibly empty and the rest of the movement is shown again. Directions already done stay lit.
+why: Phones made this familiar: marks around the face light up where the head has turned. It answers two questions without words: did it see me, and how much is left.
+wrong: The arrow plays its own animation and looks full although the person hardly moved. Or the step ends in silence and nobody knows whether it worked.
+do: The head turns halfway: half the arrow and half the marks on that side are lit. The drawn face shows the remaining half. The head turns further, and the side is complete.
+impl: Drive the fill from the measured angle, never from a clock. Measure against how this person looks straight ahead, and let staff lower the range for a stiff neck.
+verify: Ask people to stop halfway on purpose. Can they say what is still missing?
+gaps: Whether people with a stiff neck feel they have failed when a side stays empty is untested. Offer a way to finish without it.
+```
 ## Verification and evidence
 
 Test with the sound off and nothing explained. Record how many people make the right movement, and how long they take. The study behind MOV-01 is listed in [Research](research.html).

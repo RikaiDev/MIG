@@ -174,5 +174,17 @@
 		"title": "VAL-01 — 在現場簽核，不在設計稿上簽核",
 		"why": "建議",
 		"href": "/zh/validation.html#rule-val-01"
+	},
+	{
+		"keys": ["進度", "轉不夠", "建立臉部", "刻度"],
+		"title": "MOV-04 — 對方動多少，就填多少",
+		"why": "建議",
+		"href": "/zh/movement.html#rule-mov-04"
+	},
+	{
+		"keys": ["慶祝", "獎勵", "完成動畫"],
+		"title": "FLOW-02 — 真的完成時，好好慶祝一次",
+		"why": "可選",
+		"href": "/zh/interaction.html#rule-flow-02"
 	}
 ]

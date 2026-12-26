@@ -222,7 +222,7 @@
 		"href": "/validation.html#rule-val-01"
 	},
 	{
-		"keys": ["progress", "not far enough", "face enrolment", "ring"],
+		"keys": ["progress", "not far enough", "face enrolment"],
 		"title": "MOV-04 — Fill only as far as the person has moved",
 		"why": "should",
 		"href": "/movement.html#rule-mov-04"
@@ -232,6 +232,12 @@
 		"title": "MOV-05 — Count while a position is held, and start the count when the person is there",
 		"why": "may",
 		"href": "/movement.html#rule-mov-05"
+	},
+	{
+		"keys": ["identity check", "face scan", "oval", "exercise"],
+		"title": "MOV-06 — Guide a movement as a familiar activity, never as an identity check",
+		"why": "should",
+		"href": "/movement.html#rule-mov-06"
 	},
 	{
 		"keys": ["celebrate", "reward", "success animation"],

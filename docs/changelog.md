@@ -7,7 +7,7 @@ nav: "Changelog"
 
 ## 0.2.0 (draft)
 
-- New patterns: asking for a movement (MOV-01 to MOV-05), from measuring to
+- New patterns: asking for a movement (MOV-01 to MOV-06), from measuring to
   result (MEA-01 to MEA-06).
 - New rules: celebrate real completion once (FLOW-02); every step works without sound and without the picture (ACC-01);
   expect light clothing (OPT-03).

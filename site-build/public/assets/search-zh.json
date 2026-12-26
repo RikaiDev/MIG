@@ -182,7 +182,7 @@
 		"href": "/zh/validation.html#rule-val-01"
 	},
 	{
-		"keys": ["進度", "轉不夠", "建立臉部", "刻度"],
+		"keys": ["進度", "轉不夠", "建立臉部"],
 		"title": "MOV-04 — 對方動多少，就填多少",
 		"why": "建議",
 		"href": "/zh/movement.html#rule-mov-04"
@@ -192,6 +192,12 @@
 		"title": "MOV-05 — 停住的時候數拍子，而且等人到位才開始數",
 		"why": "可選",
 		"href": "/zh/movement.html#rule-mov-05"
+	},
+	{
+		"keys": ["核對身分", "掃臉", "外框", "體操"],
+		"title": "MOV-06 — 用熟悉的活動引導動作，不要像在核對身分",
+		"why": "建議",
+		"href": "/zh/movement.html#rule-mov-06"
 	},
 	{
 		"keys": ["慶祝", "獎勵", "完成動畫"],

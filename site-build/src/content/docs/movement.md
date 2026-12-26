@@ -14,9 +14,9 @@ Use when: the person has to turn, raise or shift part of the body. Do not use wh
 
 ## Demonstration
 
-<img src="assets/ask-for-movement.webp" alt="A line-drawn face inside a ring of marks: the movement shown, the person turned halfway with arrow and marks half filled, and the side complete." width="1500" height="700" loading="lazy" />
+<img src="assets/ask-for-movement.webp" alt="A line-drawn face above an arrow: the movement shown, the person turned halfway with the arrow half filled, and the movement complete." width="1500" height="700" loading="lazy" />
 
-The face turns slowly, waits, and turns back. When the person turns, face, arrow and the marks around the face follow them. Turned halfway, they are half full.
+The face turns slowly, waits, and turns back. When the person turns, face and arrow follow them. Turned halfway, the arrow is half full.
 
 ## Specification
 
@@ -88,9 +88,9 @@ tech: both
 gate: test
 scope: Guided movements that must reach a certain range, such as recording a face from several sides.
 statement: Progress follows the person's real movement. Half a turn fills half. If they stop short, what is missing stays visibly empty and the rest of the movement is shown again. Directions already done stay lit. A side counts only when it was reached and held.
-why: Phones made this familiar: marks around the face light up where the head has turned. It answers two questions without words: did it see me, and how much is left.
+why: It answers two questions without words: did it see me, and how much is left.
 wrong: The arrow plays its own animation and looks full although the person hardly moved. Or the step ends in silence and nobody knows whether it worked.
-do: The head turns halfway: half the arrow and half the marks on that side are lit. The drawn face shows the remaining half. The head turns further, and the side is complete.
+do: The head turns halfway: half the arrow is filled, and half of that side of the mirror's frame is lit. The drawn face shows the remaining half. The head turns further, and the side is complete.
 impl: Drive the fill from the measured angle, never from a clock. Measure against how this person looks straight ahead, and let staff lower the range for a stiff neck.
 verify: Ask people to stop halfway on purpose. Can they say what is still missing?
 gaps: Whether people with a stiff neck feel they have failed when a side stays empty is untested. Offer a way to finish without it.
@@ -112,6 +112,24 @@ do: The head has turned. A voice counts one, two, three, four, and with each bea
 impl: Count also for someone who moved but did not get all the way, and record only what was really held. Count for nobody who stood still. Stop at once when the person leaves.
 verify: Sound off: do people hold until the fourth light? Do they say that it felt like exercise?
 gaps: One beat a second and four beats are candidates from one project. Which counts feel familiar differs between countries.
+```
+
+```rule en
+id: MOV-06
+title: Guide a movement as a familiar activity, never as an identity check
+version: v0.2.0
+normative: should
+evidence: decision
+tech: both
+gate: lint
+scope: Recording a face, a posture or a voice while the person follows guidance.
+statement: Let the picture be understood by sight alone and lead the movement as something people already do for themselves, such as morning exercise. Put nothing around the face: no oval, no marks, no scanning line. Show progress at the edge of the glass.
+why: A frame round the face is what banks and phones use to check who somebody is. It makes people stiff and careful, as if they could fail.
+wrong: An oval with marks that light up while a voice says "hold still and look into the camera".
+do: A drawn face leads an exercise. On the side the head turns to, the frame of the mirror turns to gold. When all sides are done, the whole mirror has its frame.
+impl: Reject words of a check in spoken lines, such as line up, scan, verify or hold still. Test that progress stays away from the face. Friendly guidance never replaces consent: say before it starts that the face will be remembered.
+verify: Ask afterwards what they were doing. "Exercise" is right; "a face scan" is not.
+gaps: A decision from one project. No comparison with a ring round the face has been made.
 ```
 ## Verification and evidence
 

@@ -22,6 +22,7 @@ title: Design four distinctions into every flow: notice, detect, track, leave
 normative: should
 evidence: decision
 tech: both
+gate: person
 scope: All interactive mirror journeys.
 statement: Noticing is not wanting to operate; detecting is not selecting; losing track is not handing over to the next person; leaving is not a clean ending. Each pair gets different feedback and a different recovery path.
 why: Collapsing these states causes the classic mirror failures: photographing passersby, stealing sessions, and stranding the next user in someone else's state.
@@ -41,6 +42,7 @@ title: Explicit confirmation before photographing, storing, or publishing person
 normative: must
 evidence: decision
 tech: both
+gate: test
 scope: Any capture, storage, or sharing of identifiable personal content.
 statement: Proximity, gaze, or passing by never counts as consent to photograph, store, or publish. Capture requires an explicit, reversible confirmation step.
 why: A mirror invites bodies; bodies are not consent. The team sets this as a must, stated plainly as a team decision — not disguised as a lab-derived universal.
@@ -62,6 +64,7 @@ title: Select input methods by task conditions, with a named fallback each
 normative: should
 evidence: cross-domain
 tech: both
+gate: person
 scope: Touch, gesture, voice, physical controls, and phone-as-remote on mirrors.
 statement: Document per method: which tasks it fits, which environment it needs, and what replaces it on failure. Measure sustained and repeated mid-air operation load (fatigue), not just recognition rate.
 why: Each method fails differently — reach and smudges vs discovery and drift vs noise and privacy; one method cannot cover all tasks.

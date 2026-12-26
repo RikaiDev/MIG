@@ -108,5 +108,71 @@
 		"title": "Mirror Lab",
 		"why": "實作 · 示範",
 		"href": "/zh/lab.html"
+	},
+	{
+		"keys": ["白衣服", "數字看不見", "淺色衣物"],
+		"title": "OPT-03 — 下半部要預期背後是淺色衣服",
+		"why": "建議",
+		"href": "/zh/optics.html#rule-opt-03"
+	},
+	{
+		"keys": ["聽不到", "重聽", "看不清楚", "不識字"],
+		"title": "ACC-01 — 每一步關掉聲音要懂，遮住畫面也要懂",
+		"why": "必須",
+		"href": "/zh/people.html#rule-acc-01"
+	},
+	{
+		"keys": ["量測中", "進度", "指針"],
+		"title": "MEA-01 — 量測中只演過程，不給結果",
+		"why": "必須",
+		"href": "/zh/measure.html#rule-mea-01"
+	},
+	{
+		"keys": ["結果", "數值", "縮小"],
+		"title": "MEA-02 — 量完就縮小，把中間讓給數字",
+		"why": "建議",
+		"href": "/zh/measure.html#rule-mea-02"
+	},
+	{
+		"keys": ["矮的人", "輪椅", "眼睛高度", "數字放哪裡"],
+		"title": "MEA-03 — 數字放在鏡面中間，不放上方",
+		"why": "建議",
+		"href": "/zh/measure.html#rule-mea-03"
+	},
+	{
+		"keys": ["擋到臉", "圖案", "愛心"],
+		"title": "MEA-04 — 圖要畫對，蓋到臉也沒關係",
+		"why": "建議",
+		"href": "/zh/measure.html#rule-mea-04"
+	},
+	{
+		"keys": ["數字大小", "長者", "粗細"],
+		"title": "MEA-05 — 數字的粗細要配合看的人",
+		"why": "建議",
+		"href": "/zh/measure.html#rule-mea-05"
+	},
+	{
+		"keys": ["箭頭", "轉頭", "引導"],
+		"title": "MOV-01 — 要人做動作，就把那個動作演出來",
+		"why": "建議",
+		"href": "/zh/movement.html#rule-mov-01"
+	},
+	{
+		"keys": ["重複", "太快", "逾時"],
+		"title": "MOV-02 — 一直示範到對方做完",
+		"why": "建議",
+		"href": "/zh/movement.html#rule-mov-02"
+	},
+	{
+		"keys": ["畫臉", "卡通", "虛擬人物"],
+		"title": "MOV-03 — 只有示範動作時，才畫一張臉",
+		"why": "建議",
+		"href": "/zh/movement.html#rule-mov-03"
+	},
+	{
+		"keys": ["誰驗證", "證據", "簽核依據"],
+		"title": "VAL-01 — 在現場簽核，不在設計稿上簽核",
+		"why": "建議",
+		"href": "/zh/validation.html#rule-val-01"
 	}
 ]

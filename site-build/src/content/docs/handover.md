@@ -1,7 +1,7 @@
 ---
 title: "Pattern: deciding who controls when several approach"
 nav: Control handover
-order: 9
+order: 11
 group: Patterns
 description: Queue, request, or restart — never silent inheritance.
 ---

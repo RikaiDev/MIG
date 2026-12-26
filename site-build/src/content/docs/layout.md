@@ -20,6 +20,7 @@ title: Define each task's required reflection zone before placing information
 normative: should
 evidence: decision
 tech: both
+gate: person
 scope: All mirror content involving the human body.
 statement: Write down the reflection information each task must keep before placing anything; corners dodge the body but may be unreadable and unreachable — keep reflection, legibility, and reachability in one decision.
 why: The same UI may sit over white shirts, dark clothes, patterns, windows, or a second person; no fixed clear zone covers that.
@@ -36,6 +37,7 @@ gaps: Quantified keep-zone sizes per task await field data; v1 gives direction, 
 | Grooming, appearance check | Face and the area being worked on | Tips or menus permanently covering the spot being checked |
 | Try-on, outfit comparison | Garment outline, body proportion, turn-and-compare | Large panels covering the garment under judgment |
 | Movement guidance | Posture, joints, range of motion | Decorative animation mixed with guidance marks |
+| Measuring, reading a result | Nothing, once the person is in position | Bending or moving a picture to go around the face (MEA-04) |
 | Exhibition, play | Body or reflection zones the experience depends on | Many effects, no clue which change the user caused |
 
 ## Body references for left and right, never mirrored UI
@@ -46,6 +48,7 @@ title: Indicate direction with the user's body reference, never flip the whole U
 normative: should
 evidence: cross-domain
 tech: both
+gate: person
 scope: Movement guidance and try-on content with left/right directions.
 statement: "Raise your left hand" means the user's bodily left; design with body references, never mirror-flip the entire UI with its text.
 why: Mirrors already reverse; screen-coordinate left conflicts with felt left, and flipping mirrors the text into unreadability.

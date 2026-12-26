@@ -1,7 +1,7 @@
 ---
 title: Research basis and versioning
 nav: Research & versions
-order: 13
+order: 15
 group: Build
 description: Where rules come from, how reliable, when they update. Evidence skeleton with boundaries.
 ---
@@ -18,6 +18,8 @@ Borrow methods, not parameters. None of the studies below are mirror-device spec
 | **AR Fitting-Room Patterns, 2022** | Nine interaction patterns from systems plus literature; lends the problem–context–solution–example structure | Retail try-on context; focus-group support is not large-scale validation |
 | **3D-Mirrorcle, 2024 author version** | Names depth/position mismatch of reflection vs content as the core problem, with prototype and user-study validation | Specific stereoscopic setup; plain-screen software alone cannot claim the same effect |
 | **Reverse Vampire UI, CHI EA 2025** | Operating behind-mirror UI with the reflected hand; the interaction plane itself is a variable | 12-person pilot; authors state no general conclusions; comparison conditions differ in hardware |
+| **Animated healthcare symbols, Human Factors 2023** ([abstract](https://pubmed.ncbi.nlm.nih.gov/34969321/)) | Detailed animation removed the significant gap in understanding between middle-aged and older adults | Screen symbols, 40 + 40 people in Taiwan; abstract read, not the full paper |
+| **WHO: Deafness and hearing loss** ([fact sheet](https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss)) | Over a quarter of people above 60 have disabling hearing loss: no step may depend on sound | A population figure, not a design rule |
 
 A transplant warning worth stating plainly:
 
@@ -35,6 +37,10 @@ Porting Looking Glass to real mirrors must test *recognizable digital response* 
 | **IBM Carbon** | Single-page organization (usage / demo / spec / verification); do–don't with handoff | A component library as the star; patterns lead here |
 | **Japan Digital Agency design system (typography)** | Noto family pairing, 170% CJK body line-height, 140% headings, links never color-only, 14px floor | JP-government context; our serif pairing and warm tokens are our own decision |
 
+## Checks behind the rules
+
+Every rule names the strongest check a product can put behind it. Prefer them in this order: a **type** that makes the mistake impossible to write, a **lint** rule that stops it before commit, a **test** that stops it before merge, and a **person** on site for what no program can judge. This guide checks itself the same way: a rule with a missing field stops the build, and the English and Chinese editions must hold the same rules.
+
 ## Versions
 
-Semantic. Minor = new proposed rules. Major = a validation graduates or revokes a rule. Tools must record which MIG version they cite. Current: v0.1.0 draft, provisional, not ratified.
+Semantic. Minor = new proposed rules. Major = a validation graduates or revokes a rule. Tools must record which MIG version they cite. Current: v0.2.0 draft, provisional, not ratified.

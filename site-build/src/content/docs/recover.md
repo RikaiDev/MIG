@@ -1,7 +1,7 @@
 ---
 title: "Pattern: recovering after tracking loss"
 nav: Recover tracking
-order: 8
+order: 10
 group: Patterns
 description: Pause submission, show how to resume, never hand the session to a bystander.
 ---

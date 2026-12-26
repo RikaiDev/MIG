@@ -1,7 +1,7 @@
 ---
 title: 模式：結束體驗並清除個人內容
 nav: 結束清除
-order: 10
+order: 12
 group: 模式
 description: 完成、取消、清除資料、為下一位重設——離開不等於結束。
 ---

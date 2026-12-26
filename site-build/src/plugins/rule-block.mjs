@@ -3,7 +3,8 @@
  * Fields (one per line, `key: value`; continuation lines append):
  * id, title, normative (must|should|may), evidence
  * (physical|direct|cross-domain|decision|hypothesis), tech
- * (optical|video|both), scope, statement, why, wrong, do, fix, impl,
+ * (optical|video|both), gate (type|lint|test|person: the strongest check a
+ * product can put behind the rule), scope, statement, why, wrong, do, fix, impl,
  * verify, gaps, version (optional, defaults to v0.1.0).
  * Fence meta selects label language: ```rule en (default: zh).
  */
@@ -33,6 +34,20 @@ const TECH = {
 	zh: { optical: "光學鏡面", video: "影像鏡面", both: "兩種鏡面" },
 	en: { optical: "optical", video: "video", both: "both" },
 };
+const GATE = {
+	zh: {
+		type: "型別：錯的寫不出來",
+		lint: "靜態檢查：錯的提交不了",
+		test: "自動測試：錯的合併不了",
+		person: "真人檢查：找人到現場試",
+	},
+	en: {
+		type: "Type: the mistake cannot be written",
+		lint: "Lint: the mistake cannot be committed",
+		test: "Test: the mistake cannot be merged",
+		person: "Person: people try it on site",
+	},
+};
 const SECTIONS = {
 	zh: [
 		["scope", "適用範圍"],
@@ -42,6 +57,7 @@ const SECTIONS = {
 		["do", "正例"],
 		["fix", "建議做法"],
 		["impl", "實作注意"],
+		["gate", "用什麼擋"],
 		["verify", "驗證方法"],
 		["gaps", "已知缺口"],
 	],
@@ -53,6 +69,7 @@ const SECTIONS = {
 		["do", "Do instead"],
 		["fix", "Fix"],
 		["impl", "Implementation notes"],
+		["gate", "Strongest check"],
 		["verify", "Verify"],
 		["gaps", "Known gaps"],
 	],
@@ -62,7 +79,7 @@ function esc(s) {
 	return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 }
 
-function parseRule(text) {
+export function parseRule(text) {
 	const fields = {};
 	let current = null;
 	for (const line of text.split("\n")) {
@@ -80,6 +97,7 @@ function parseRule(text) {
 		"normative",
 		"evidence",
 		"tech",
+		"gate",
 		"statement",
 	]) {
 		if (!fields[k]) throw new Error(`rule block missing field: ${k}`);
@@ -94,6 +112,8 @@ function parseRule(text) {
 		throw new Error(`bad evidence: ${fields.evidence}`);
 	if (!["optical", "video", "both"].includes(fields.tech))
 		throw new Error(`bad tech: ${fields.tech}`);
+	if (!Object.hasOwn(GATE.en, fields.gate))
+		throw new Error(`bad gate: ${fields.gate}`);
 	return fields;
 }
 
@@ -121,7 +141,8 @@ export default function ruleBlock() {
 			html += `<h3 class="rule-title">${esc(f.title)}</h3>`;
 			for (const [key, label] of L.sections) {
 				if (!f[key]) continue;
-				html += `<div class="rule-sec"><p class="rule-label">${label}</p><p>${esc(f[key])}</p></div>`;
+				const text = key === "gate" ? GATE[lang][f.gate] : f[key];
+				html += `<div class="rule-sec"><p class="rule-label">${label}</p><p>${esc(text)}</p></div>`;
 			}
 			html += `<a class="rule-anchor" href="#${slug}" aria-label="${L.anchor}">¶</a></section>`;
 			parent.children[index] = { type: "html", value: html };

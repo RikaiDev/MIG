@@ -21,7 +21,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2
       - run: bun install --cwd site-build
+      - run: bun run --cwd site-build test
       - run: bun run --cwd site-build build
+      - run: bun run --cwd site-build lint
+      - run: bun run --cwd site-build design:check
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site-build/dist

@@ -1,7 +1,7 @@
 ---
 title: 模式：多人靠近時決定誰在控制
 nav: 控制交接
-order: 9
+order: 11
 group: 模式
 description: 排隊、請求或重來——絕不無聲繼承。
 ---

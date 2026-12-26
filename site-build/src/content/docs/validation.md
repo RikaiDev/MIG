@@ -1,7 +1,7 @@
 ---
 title: Validation and deployment
 nav: Validation
-order: 11
+order: 13
 group: Build
 description: Does the mockup still hold on site? Optics tests, environment matrix, calibration, acceptance.
 ---
@@ -14,6 +14,7 @@ title: Sign off on site, never on mockups alone
 normative: should
 evidence: decision
 tech: both
+gate: person
 scope: Every mirror deployment before launch and after any hardware, lighting, or placement change.
 statement: Acceptance requires the optics test, the environment matrix, and the field checklist on the checklists page — all run on the installed unit, with recorded conditions.
 why: Mockups cannot reproduce additive brightness, behind-mirror depth, or sensing quality; signing off in the studio signs off a different device.

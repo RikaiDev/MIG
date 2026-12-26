@@ -22,6 +22,7 @@ title: 每條流程都要處理四組區分：注意到、偵測到、追蹤到�
 normative: should
 evidence: decision
 tech: both
+gate: person
 scope: 所有互動鏡面歷程。
 statement: 注意到不等於想操作；偵測到不等於已選取；追蹤不到不等於換下一個人；離開不等於流程已妥善結束。每組配不同回饋與不同恢復路徑。
 why: 壓扁這些狀態就是鏡面經典故障：拍下路人、搶走工作階段、把下一位丟在別人的狀態裡。
@@ -41,6 +42,7 @@ title: 拍攝、儲存或公開個人內容前取得明確確認
 normative: must
 evidence: decision
 tech: both
+gate: test
 scope: 任何可識別個人內容的拍攝、儲存或分享。
 statement: 靠近、注視或路過絕不等於同意拍攝、儲存或公開。拍攝需要明確、可撤回的確認步驟。
 why: 鏡子邀請身體，身體不是同意書。團隊把這條訂為必須，並老實標為團隊決策——不假裝是某篇實驗推導出的唯一解。
@@ -62,6 +64,7 @@ title: 按任務條件選擇輸入方式，每種都要有具名替代
 normative: should
 evidence: cross-domain
 tech: both
+gate: person
 scope: 鏡面上的觸控、手勢、語音、實體控制與手機輔助。
 statement: 每種方式寫下：適合什麼任務、需要什麼環境、失敗時用什麼替代。量測持續與重複懸空操作的身體負擔，不只測辨識率。
 why: 每種方式的失敗模式不同——距離與指紋、發現與漂移、噪音與隱私；一種方式覆蓋不了所有任務。

@@ -4,6 +4,7 @@
  *   shell/responsive rules, while components.css owns content components.
  * - DRY: no duplicate top-level selectors per file.
  * - YAGNI: dead-selector denylist; per-file line cap stops bloat recurrence.
+ * - MEA-04: pictures in a page keep their own proportions.
  * Usage: bun check-css.mjs
  */
 import { readFileSync } from "node:fs";
@@ -36,6 +37,9 @@ const fail = (msg) => {
 	failures++;
 	console.log(`FAIL ${msg}`);
 };
+
+if (!/\.main img \{[^}]*height: auto;/.test(readFileSync(FILES[1], "utf-8")))
+	fail("site.css: .main img needs height: auto, or pictures are stretched");
 
 for (const file of FILES) {
 	const name = file.split("/").pop();

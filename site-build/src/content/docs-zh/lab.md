@@ -1,7 +1,7 @@
 ---
 title: Mirror Lab
 nav: Mirror Lab
-order: 14
+order: 16
 group: 實作
 description: 用三個免攝影機互動，看懂鏡面上的光、位置與使用流程。
 ---

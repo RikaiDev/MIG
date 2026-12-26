@@ -22,6 +22,7 @@ title: Never use black screen areas to mask the real reflection
 normative: must
 evidence: physical
 tech: optical
+gate: person
 scope: Passive half-mirror plus display behind it; does not directly apply to camera compositing or hardware with physical masking.
 statement: Never treat a digital black region as an opaque plate that hides the scene.
 why: Black only lowers display emission; front-environment reflection remains. A direct consequence of additive optics, not a visual style preference.
@@ -39,6 +40,7 @@ title: Test legibility on reflection backgrounds, not just hex codes
 normative: should
 evidence: physical
 tech: optical
+gate: person
 scope: All optical-mirror content containing text and icons.
 statement: Legibility tests must run on at least three reflection backgrounds (light clothing, dark clothing, bright window or a second person); passing mockup color contrast does not count as passing.
 why: The background belongs to the user and the room, not the designer; visual competition changes drastically with it.
@@ -48,6 +50,24 @@ fix: Build a background matrix (clothing lightness × ambient level × second pe
 impl: Record lux, distance, and clothing per cell; re-run the matrix after any lighting or placement change.
 verify: Swap three backgrounds on site and measure task legibility success; "white on black" is a candidate, not a universal answer.
 gaps: Minimum acceptable legibility thresholds per task not yet established; v1 requires recording, sets no universal number.
+```
+
+```rule en
+id: OPT-03
+title: Expect light clothing behind the lower half
+version: v0.2.0
+normative: should
+evidence: physical
+tech: optical
+gate: person
+scope: Content on passive half-mirrors.
+statement: Before fixing the position of anything that must be read, view it as light added over a white shirt.
+why: The display can only add light. Behind a white shirt there is little left to add, so light figures fade.
+wrong: Gold figures on the chest look fine on a dark mock-up and vanish on a visitor in white.
+do: Figures sit in the middle of the glass, over the face or the room behind. A white shirt is part of every review.
+impl: Preview with additive blending over a light shape. Then repeat on the real glass, because the preview knows nothing about your coating.
+verify: A person in a white shirt reads every figure from the normal standing place.
+gaps: A tall person may still bring the shirt up to the middle. Reading the brightness behind a figure and moving it is an idea, not a tested method.
 ```
 
 ## Mirror, screen, and reflection are not coplanar
@@ -60,6 +80,7 @@ title: Separate three positioning modes, with their own calibration and feedback
 normative: should
 evidence: cross-domain
 tech: both
+gate: type
 scope: Any design registering digital markers to bodies or space.
 statement: Pick exactly one: fixed on screen (time, instructions, status), following body parts (face effects, posture cues), located in mirror space (reflected hand operating virtual objects behind the mirror); each gets its own calibration and feedback, never one shared flat-layout rulebook.
 why: Error sources differ (screen coordinates vs body tracking vs viewing parallax); mixing them makes alignment failures undebuggable.
@@ -81,6 +102,7 @@ title: Confirm five hardware conditions before visual design
 normative: should
 evidence: physical
 tech: optical
+gate: person
 scope: Design kickoff for optical-mirror projects.
 statement: All five items below need written confirmation before visual design starts; any unknown marks its design decisions as assumptions, never sign-off.
 why: None of these can be fixed in UI alone; discovering them late means redoing the work.

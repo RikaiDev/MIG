@@ -1,7 +1,7 @@
 ---
 title: 模式：追蹤中斷後恢復操作
 nav: 追蹤恢復
-order: 8
+order: 10
 group: 模式
 description: 暫停提交、顯示恢復方式，絕不把工作階段交給旁觀者。
 ---

@@ -431,3 +431,9 @@ body {
 		scrollbar-color: auto;
 	}
 }
+
+/* Pictures keep their own proportions at every width (MEA-04). */
+.main img {
+	max-width: 100%;
+	height: auto;
+}

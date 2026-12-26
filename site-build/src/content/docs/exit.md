@@ -1,7 +1,7 @@
 ---
 title: "Pattern: ending and clearing personal content"
 nav: End & clear
-order: 10
+order: 12
 group: Patterns
 description: Finish, cancel, clear data, reset for the next user — leaving is not an ending.
 ---

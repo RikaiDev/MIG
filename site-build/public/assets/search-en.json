@@ -143,5 +143,76 @@
 		"title": "Mirror Lab",
 		"why": "build · demos",
 		"href": "/lab.html"
+	},
+	{
+		"keys": ["white shirt", "figures vanish", "light clothing"],
+		"title": "OPT-03 — Expect light clothing behind the lower half",
+		"why": "should",
+		"href": "/optics.html#rule-opt-03"
+	},
+	{
+		"keys": ["sound off", "hearing loss", "deaf", "cannot read"],
+		"title": "ACC-01 — Every step works without sound, and again without the picture",
+		"why": "must",
+		"href": "/people.html#rule-acc-01"
+	},
+	{
+		"keys": ["while measuring", "progress", "needle"],
+		"title": "MEA-01 — While measuring, show the work, never a result",
+		"why": "must",
+		"href": "/measure.html#rule-mea-01"
+	},
+	{
+		"keys": ["result", "value", "shrink"],
+		"title": "MEA-02 — When done, shrink the picture and give the middle to the figure",
+		"why": "should",
+		"href": "/measure.html#rule-mea-02"
+	},
+	{
+		"keys": [
+			"short people",
+			"wheelchair",
+			"eye height",
+			"where to put numbers"
+		],
+		"title": "MEA-03 — Put figures in the middle of the glass, not at the top",
+		"why": "should",
+		"href": "/measure.html#rule-mea-03"
+	},
+	{
+		"keys": ["covers the face", "picture shape", "heart"],
+		"title": "MEA-04 — Draw the picture correctly, even across the face",
+		"why": "should",
+		"href": "/measure.html#rule-mea-04"
+	},
+	{
+		"keys": ["number size", "older people", "bold"],
+		"title": "MEA-05 — Fit the weight of the figures to the reader",
+		"why": "should",
+		"href": "/measure.html#rule-mea-05"
+	},
+	{
+		"keys": ["arrow", "turn head", "guidance"],
+		"title": "MOV-01 — Ask for a movement by showing that movement",
+		"why": "should",
+		"href": "/movement.html#rule-mov-01"
+	},
+	{
+		"keys": ["repeat", "too fast", "timeout"],
+		"title": "MOV-02 — Repeat the demonstration until the person has done it",
+		"why": "should",
+		"href": "/movement.html#rule-mov-02"
+	},
+	{
+		"keys": ["drawn face", "avatar", "cartoon"],
+		"title": "MOV-03 — Draw a face only to demonstrate a movement",
+		"why": "should",
+		"href": "/movement.html#rule-mov-03"
+	},
+	{
+		"keys": ["who tested it", "evidence", "sign-off"],
+		"title": "VAL-01 — Sign off on site, never on mockups alone",
+		"why": "should",
+		"href": "/validation.html#rule-val-01"
 	}
 ]

@@ -1,7 +1,7 @@
 ---
 title: Mirror Lab
 nav: Mirror Lab
-order: 14
+order: 16
 group: Build
 description: Three no-camera interactions explain mirror light, placement, and the visitor journey.
 ---

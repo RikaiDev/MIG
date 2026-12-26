@@ -1,7 +1,7 @@
 ---
 title: Field checklists
 nav: Checklists
-order: 12
+order: 14
 group: Build
 description: Optics test, environment matrix, field acceptance — check item by item.
 ---
@@ -36,3 +36,5 @@ description: Optics test, environment matrix, field acceptance — check item by
 | F5 | Height / seating / wheelchair pass completed | |
 | F6 | End-to-end latency measured and within budget | |
 | F7 | Cleaning mode verified (no accidental input, fog handled) | |
+| F8 | Every step understood with the sound off, and by others with the picture covered | |
+| F9 | Figures read aloud by a short, a tall and a seated person, one of them in a white shirt | |

@@ -1,7 +1,7 @@
 ---
 title: 驗證與部署
 nav: 驗證部署
-order: 11
+order: 13
 group: 實作
 description: 設計稿到了現場是否仍成立？光學測試、環境矩陣、校準與驗收。
 ---
@@ -14,6 +14,7 @@ title: 在現場簽核，不在設計稿上簽核
 normative: should
 evidence: decision
 tech: both
+gate: person
 scope: 每次鏡面上線前，以及任何硬體、燈光、擺位變更後。
 statement: 驗收必須跑完檢查清單頁的光學測試、環境矩陣、現場驗收表——全部在已安裝的機器上跑，並記錄條件。
 why: 設計稿重現不了疊加亮度、鏡後深度與感測品質；在工作室簽核等於簽了另一台機器。

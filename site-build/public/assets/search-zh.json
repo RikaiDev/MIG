@@ -158,6 +158,12 @@
 		"href": "/zh/measure.html#rule-mea-06"
 	},
 	{
+		"keys": ["順序", "體操", "休息心跳"],
+		"title": "MEA-07 — 先量測，再活動",
+		"why": "必須",
+		"href": "/zh/measure.html#rule-mea-07"
+	},
+	{
 		"keys": ["箭頭", "轉頭", "引導"],
 		"title": "MOV-01 — 要人做動作，就把那個動作演出來",
 		"why": "建議",

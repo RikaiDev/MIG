@@ -198,6 +198,12 @@
 		"href": "/measure.html#rule-mea-06"
 	},
 	{
+		"keys": ["order", "exercise", "resting pulse"],
+		"title": "MEA-07 — Measure first, move afterwards",
+		"why": "must",
+		"href": "/measure.html#rule-mea-07"
+	},
+	{
 		"keys": ["arrow", "turn head", "guidance"],
 		"title": "MOV-01 — Ask for a movement by showing that movement",
 		"why": "should",

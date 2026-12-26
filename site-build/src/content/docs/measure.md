@@ -136,6 +136,24 @@ verify: Measure the same still person with the picture on and off, in random ord
 gaps: The effect has not been measured on real glass.
 ```
 
+```rule en
+id: MEA-07
+title: Measure first, move afterwards
+version: v0.2.0
+normative: must
+evidence: decision
+tech: both
+gate: test
+scope: Mirrors that measure the pulse or blood pressure and also lead a movement or a game.
+statement: Take the measurement before any exercise or game in the same visit. A measurement that fails does not cancel what comes after it.
+why: Movement and excitement raise the pulse and blood pressure, so the value would describe the exercise and not the person at rest.
+wrong: A warm-up to break the ice, and then the pulse straight away.
+do: Sit, rest a little, measure, hear the result, then exercise and play.
+impl: Give the order one owner, and test that no exercise starts before the measurement.
+verify: Go through a whole visit, once with a successful measurement and once with a failed one.
+gaps: How long someone who has just walked up needs to rest has not been measured here.
+```
+
 ## Verification and evidence
 
 These rules are design decisions from one half-mirror project, checked on simulated reflections: an average person, a shorter person, and a white shirt. No users have been observed yet. The rules move up in evidence only after tests on real glass.

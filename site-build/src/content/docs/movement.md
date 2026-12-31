@@ -69,7 +69,7 @@ evidence: decision
 tech: both
 gate: lint
 scope: Any drawn person on a mirror.
-statement: A simple, friendly line-drawn face may appear while it demonstrates a head movement, and at no other time. It is not a portrait, a camera picture or a character. Offer more than one face, choose only from what the person has told you, and never guess gender from the camera, neither for the face nor for a form of address.
+statement: A simple, friendly line-drawn face may appear while it demonstrates a head movement, and at no other time. It is not a portrait, a camera picture or a character. Offer more than one face, choose only from what the person has told you, and never guess gender from the camera.
 why: The person already sees themself. A drawn person competes with the reflection unless it shows something the reflection cannot: the movement before it is made.
 wrong: A cartoon host stays on the glass. Or the mirror decides from the camera that a visitor is a woman.
 do: The face appears, turns, follows the person, and leaves when the step ends.
